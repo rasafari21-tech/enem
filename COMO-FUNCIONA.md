@@ -38,13 +38,17 @@ La clase sigue este orden (varía un poco según la materia):
 
 | Parte | Qué hace | Por qué |
 |---|---|---|
-| Glosario | Como máximo 12 palabras nuevas o falsos amigos (bilhão ≠ billón). Empieza cerrado: **tocar la palabra marcada muestra su definición** | Explicación junto al texto, sin ir y volver |
+| Glosario | Como máximo 12 palabras nuevas, falsos amigos (bilhão ≠ billón) o conectores que engañan (todavia, aliás). Empieza cerrado: **tocar la palabra marcada muestra su definición** | Explicación junto al texto, sin ir y volver |
 | Apertura en el bus | 2 errores de días anteriores (no oficiales: esos van a la escalera); 1 por tema, sin repetir temas de los últimos 3 días | Recuperación espaciada |
-| Preguntas previas | 1–2 preguntas del tema antes de enseñarlo («chute com honestidade») | Intentar antes ayuda a fijar después |
-| Clase en segmentos | En cada segmento: regla en un recuadro, ejemplo limpio, **ejemplo práctico de la vida real** con la decisión clave en blanco, y la regla con huecos para completar | Ejemplos resueltos que se van desvaneciendo; todas las cuentas, una operación por línea |
+| Preguntas previas | 2 preguntas sobre las 2 ideas más importantes, antes de enseñarlas («chute com honestidade»). El texto marca «← isto responde à PQ1» donde está la respuesta | Intentar antes ayuda a fijar después, pero solo lo preguntado y si la respuesta aparece luego |
+| Clase en segmentos | Cada segmento empieza con «Segmento n/3» y la pregunta que responde. Luego **2 situaciones cortas** con el mismo principio y distinta apariencia («¿qué tienen en común?»), y recién ahí la regla en un recuadro. Sigue el **ejemplo resuelto correcto** (un «¿por qué este paso?» en el paso clave) y el **ejemplo práctico** (la 2ª situación resuelta, con la decisión clave en blanco). Después una **refutación** («Muita gente pensa que… Na verdade…»), si se puede con un error propio. Cierra con una **recuperación con mis palabras** (no huecos) y, tras el 3er segmento, la **S4 acumulativa** sobre el segmento 1 | Comparar casos induce el esquema; ejemplo correcto antes del error; recuperar sin copiar fija más; todas las cuentas, una operación por línea |
 | Nivel 1 · mezclado | Una pregunta parecida a un tema anterior (hay que decidir qué regla usar) y una de «¿en qué línea está el error?» | Distinguir temas, no solo aplicar la regla recién leída |
-| Nivel 2 · leer y planear | Un **ejemplo resuelto de lectura** en 4 líneas (qué pide · datos que uso · qué sobra o qué hay que deducir · regla). Después 2 preguntas originales (no oficiales) tipo ENEM: primero se elige el **plan** (regla + qué sobra), y recién ahí aparecen las alternativas | Entrena lo que más se falla en el ENEM: leer y plantear |
-| Cierre | Recordar sin mirar | Recuperación |
+| Nivel 2 · leer y planear | Un **ejemplo resuelto de lectura** en 4 líneas (qué pide · datos que uso · qué sobra o qué hay que deducir · regla). Después 2 preguntas originales (no oficiales) tipo ENEM: primero se elige el **plan** (regla + qué sobra), y recién ahí aparecen las alternativas. Q1 en un contexto distinto a los de la clase; Q2 más lejano (otra área u otra representación). Cada una con «meta: 3 min» | Entrena lo que más se falla en el ENEM: leer, plantear y reconocer el tema en un contexto nuevo |
+| Cierre · explícalo | Lo último de la clase: sin mirar, explicar el tema a un amigo de 12 años en 3 líneas (la regla · por qué funciona · un ejemplo propio). La respuesta escondida trae un modelo para comparar | Autoexplicación; la clase avisa desde el inicio que al final hay que explicarla |
+
+**Antes de estudiar:** la IA resuelve cada pregunta dos veces por caminos distintos antes de entregar la clase. Al pegarla, la app comprueba que la letra de «Resposta» del texto sea la misma que la del JSON; si no lo es, pide la corrección.
+
+En las materias de lectura, las secciones también terminan con recuperación con mis palabras y una pregunta acumulativa, y los confundibles van lado a lado con el detalle que los distingue. El Nivel 2 usa un texto-base (documento, mapa, charge), sin cuentas.
 
 Las listas de repaso (varios temas a la vez) usan un **mapa de reconocimiento**: pistas de cada tema y con qué se confunde. Después vienen preguntas de «¿qué tema resuelve esto?» sin las palabras-pista, con pares que se confunden.
 
@@ -96,6 +100,7 @@ Cada error oficial (y cada acierto marcado como chute) entra en la escalera. Los
 
 ## 6. Correcciones
 
+- **En casa, después del bus:** la IA explica directo cada error (respuesta, paso clave y por qué la alternativa marcada parecía correcta), empezando por los que se marcaron con certeza. Después pide explicar lo que se erró como a un amigo de 12 años y hace una pregunta de «¿por qué?». El gabarito manda: la IA no cambia de posición porque se insista, solo si se le muestra un paso de razonamiento correcto.
 - **Diaria (micro-corrección):** el prompt de casa lleva las respuestas del día y como máximo 2 errores (1 en semana leve): recaídas recientes de la escalera y errores nuevos de los últimos 10 días sin ficha. La IA corrige con pistas, sin dar la respuesta de entrada.
 - **Prueba del sábado:** la corrección va en **rondas de hasta 4 errores** (E1, E2…), primero los que se respondieron con certeza. Hasta 2 rondas el mismo día; las que sobran, una por día a partir del día siguiente.
 

@@ -39,7 +39,7 @@ La clase sigue este orden (varía un poco según la materia):
 | Parte | Qué hace | Por qué |
 |---|---|---|
 | Glosario | Como máximo 12 palabras nuevas o falsos amigos (bilhão ≠ billón). Empieza cerrado: **tocar la palabra marcada muestra su definición** | Explicación junto al texto, sin ir y volver |
-| Apertura en el bus | 2 errores de otros días y otras materias; 1 por tema, sin repetir temas de los últimos 3 días | Recuperación espaciada |
+| Apertura en el bus | 2 errores de días anteriores (no oficiales: esos van a la escalera); 1 por tema, sin repetir temas de los últimos 3 días | Recuperación espaciada |
 | Preguntas previas | 1–2 preguntas del tema antes de enseñarlo («chute com honestidade») | Intentar antes ayuda a fijar después |
 | Clase en segmentos | En cada segmento: regla en un recuadro, ejemplo limpio, **ejemplo práctico de la vida real** con la decisión clave en blanco, y la regla con huecos para completar | Ejemplos resueltos que se van desvaneciendo; todas las cuentas, una operación por línea |
 | Nivel 1 · mezclado | Una pregunta parecida a un tema anterior (hay que decidir qué regla usar) y una de «¿en qué línea está el error?» | Distinguir temas, no solo aplicar la regla recién leída |
@@ -76,7 +76,9 @@ Las listas de repaso (varios temas a la vez) usan un **mapa de reconocimiento**:
 
 ---
 
-## 5. Reconsolidación: cada error oficial sube 4 escalones
+## 5. Reconsolidación: la escalera de 4 escalones
+
+Cada error oficial (y cada acierto marcado como chute) entra en la escalera. Los errores con certeza o duda empiezan en N1; los chutes, los blancos y los de ediciones selladas empiezan directo en N2.
 
 | Escalón | Qué es | Cuándo |
 |---|---|---|
@@ -85,17 +87,17 @@ Las listas de repaso (varios temas a la vez) usan un **mapa de reconocimiento**:
 | N3 | Transferencia: otra habilidad o más difícil (exige certeza) | +7 días |
 | N4 | Retención: otra edición (exige certeza) = **consolidado** | +16 días |
 
-- Si se vuelve a fallar (**recaída**), baja de escalón y va a la micro-corrección.
-- **Dónde aparecen:** 2 vagas por práctica del bloque, hasta 12 en la prueba del sábado, los atrasados el domingo, y «♻ Reconsolidação do dia» en los días sin práctica.
-- **Nunca se repite una pregunta en dos listas:** si ya se respondió en una, desaparece de las otras.
+- Si se vuelve a fallar (**recaída**), vuelve a N1 (si nunca pasó la original) o a N2, reaparece en 2 días y va a la micro-corrección.
+- **Dónde aparecen:** 1–3 vagas por práctica del bloque según la cola (2 normalmente, 1 en semana leve, 3 si hay más de 10 pendientes, 0 si no hay ninguno), hasta 12 en la prueba del sábado, los atrasados (2+ días) el domingo, y «♻ Reconsolidação do dia» en los días sin práctica.
+- **Sin repetir entre listas:** si una pregunta ya se respondió en otra lista desde la fecha de esta, desaparece. Si un tema se queda sin preguntas nuevas, vuelve la original.
 - **Fichas de error:** «Errei porque … | Regra: … | Reconhecer: …». Se guardan desde las rondas de corrección, la micro-corrección o el lote de fichas, y vuelven a aparecer junto a la pregunta y en el tema.
 
 ---
 
 ## 6. Correcciones
 
-- **Diaria (micro-corrección):** el prompt de casa lleva las respuestas del día y como máximo 2 errores de la escalera. La IA corrige con pistas, sin dar la respuesta de entrada.
-- **Prueba del sábado:** la corrección va en **rondas de hasta 4 errores** (E1, E2…), primero los que se respondieron con certeza. Una ronda por día, a partir del día siguiente.
+- **Diaria (micro-corrección):** el prompt de casa lleva las respuestas del día y como máximo 2 errores (1 en semana leve): recaídas recientes de la escalera y errores nuevos de los últimos 10 días sin ficha. La IA corrige con pistas, sin dar la respuesta de entrada.
+- **Prueba del sábado:** la corrección va en **rondas de hasta 4 errores** (E1, E2…), primero los que se respondieron con certeza. Hasta 2 rondas el mismo día; las que sobran, una por día a partir del día siguiente.
 
 ---
 

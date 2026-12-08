@@ -1,0 +1,128 @@
+# Cómo funciona el sistema de estudio ENEM 2027
+
+Guía del flujo de la app: qué pasa cada día, de dónde salen las preguntas y cómo se mide el avance. Esta versión no tiene datos personales: el progreso real y la memoria completa del proyecto están en un repositorio privado.
+
+---
+
+## 1. La semana
+
+| Día | Bloque 1 · 12:00–13:30 | Bloque 2 · 17:30–19:00 |
+|---|---|---|
+| Lunes a viernes | **En el bus**: solo el celular, muchas veces sin internet. Clase preparada por la IA. | **En casa**: IA y cuaderno. Corrección y preguntas oficiales. |
+| Sábado | «Prova do que já estudei» (preguntas oficiales de lo estudiado) o un simulado completo | Corrección de la prueba en rondas |
+| Domingo | Libre | Solo 20 min de revisión (errores atrasados) |
+
+El plan va semana a semana hasta el ENEM 2027. Respeta los prerrequisitos y se reordena según el rendimiento.
+
+---
+
+## 2. El ciclo de un bloque
+
+1. **Preparar amanhã.** La noche anterior se copia el *pacote* del bloque siguiente. Es un prompt ya completo que lleva:
+   - el tema;
+   - los errores que tocan repasar;
+   - temas parecidos ya estudiados;
+   - las reglas de la clase.
+2. **La IA genera la clase** en HTML. Se pega en el bloque y la app la valida: largo, glosario, formato de las preguntas, alternativas parejas.
+3. **En el bus** se lee la clase y se responden sus preguntas dentro de la app, sin internet.
+4. **En casa:**
+   - la **práctica oficial del bloque**: preguntas reales del INEP del tema, más las de reconsolidación;
+   - la **micro-corrección** con la IA: el botón «Copiar prompt de casa» ya lleva las respuestas y los errores.
+5. **Sincronizar.** Todo se guarda en el celular y se sube solo a GitHub cuando hay internet.
+
+---
+
+## 3. Cómo está hecha la clase
+
+La clase sigue este orden (varía un poco según la materia):
+
+| Parte | Qué hace | Por qué |
+|---|---|---|
+| Glosario | Como máximo 12 palabras nuevas o falsos amigos (bilhão ≠ billón). Empieza cerrado: **tocar la palabra marcada muestra su definición** | Explicación junto al texto, sin ir y volver |
+| Apertura en el bus | 2 errores de otros días y otras materias; 1 por tema, sin repetir temas de los últimos 3 días | Recuperación espaciada |
+| Preguntas previas | 1–2 preguntas del tema antes de enseñarlo («chute com honestidade») | Intentar antes ayuda a fijar después |
+| Clase en segmentos | En cada segmento: regla en un recuadro, ejemplo limpio, **ejemplo práctico de la vida real** con la decisión clave en blanco, y la regla con huecos para completar | Ejemplos resueltos que se van desvaneciendo; todas las cuentas, una operación por línea |
+| Nivel 1 · mezclado | Una pregunta parecida a un tema anterior (hay que decidir qué regla usar) y una de «¿en qué línea está el error?» | Distinguir temas, no solo aplicar la regla recién leída |
+| Nivel 2 · leer y planear | Un **ejemplo resuelto de lectura** en 4 líneas (qué pide · datos que uso · qué sobra o qué hay que deducir · regla). Después 2 preguntas originales (no oficiales) tipo ENEM: primero se elige el **plan** (regla + qué sobra), y recién ahí aparecen las alternativas | Entrena lo que más se falla en el ENEM: leer y plantear |
+| Cierre | Recordar sin mirar | Recuperación |
+
+Las listas de repaso (varios temas a la vez) usan un **mapa de reconocimiento**: pistas de cada tema y con qué se confunde. Después vienen preguntas de «¿qué tema resuelve esto?» sin las palabras-pista, con pares que se confunden.
+
+**En cada pregunta la app pide:**
+- **Certeza:** S (sé), D (dúvida), C (chute).
+- **Tipo de error** si se falla, obligatorio en el momento de responder:
+  - C conceito;
+  - P procedimento/cálculo;
+  - I interpretação;
+  - M modelagem;
+  - S descuido;
+  - T tempo.
+
+  El chute y el blanco se registran solos. Los errores de días anteriores no se vuelven a cobrar.
+- **Tiempo:** se mide en silencio, solo con la app abierta y la pregunta en pantalla.
+
+«Ver resposta» se desbloquea recién después de marcar una alternativa.
+
+---
+
+## 4. Las preguntas oficiales
+
+- **Banco:** más de 4.000 preguntas oficiales (ENEM y PPL), con el gabarito verificado contra los microdatos del INEP, los parámetros TRI y el tema de cada una.
+  - Las ediciones reservadas para simulados quedan ocultas hasta su fecha. El ENEM 2026 está sellado hasta el simulado final.
+  - Las preguntas con defecto (texto de apoyo perdido o anuladas por el INEP) quedan fuera. El botón «⚠ Questão com defeito» reporta una.
+- **Práctica del bloque:** solo entran preguntas cuyo tema principal **ya tuvo clase**.
+- **Antes de A–E:** un toque en «Reli a pergunta final», para releer qué se pide.
+- **Scroll:** feed de preguntas oficiales de temas ya estudiados, para practicar suelto.
+
+---
+
+## 5. Reconsolidación: cada error oficial sube 4 escalones
+
+| Escalón | Qué es | Cuándo |
+|---|---|---|
+| N1 | Rehacer la pregunta original | +2 días (solo errores con certeza o duda) |
+| N2 | Pregunta gemela: mismo tema y habilidad, dificultad parecida | +3 días |
+| N3 | Transferencia: otra habilidad o más difícil (exige certeza) | +7 días |
+| N4 | Retención: otra edición (exige certeza) = **consolidado** | +16 días |
+
+- Si se vuelve a fallar (**recaída**), baja de escalón y va a la micro-corrección.
+- **Dónde aparecen:** 2 vagas por práctica del bloque, hasta 12 en la prueba del sábado, los atrasados el domingo, y «♻ Reconsolidação do dia» en los días sin práctica.
+- **Nunca se repite una pregunta en dos listas:** si ya se respondió en una, desaparece de las otras.
+- **Fichas de error:** «Errei porque … | Regra: … | Reconhecer: …». Se guardan desde las rondas de corrección, la micro-corrección o el lote de fichas, y vuelven a aparecer junto a la pregunta y en el tema.
+
+---
+
+## 6. Correcciones
+
+- **Diaria (micro-corrección):** el prompt de casa lleva las respuestas del día y como máximo 2 errores de la escalera. La IA corrige con pistas, sin dar la respuesta de entrada.
+- **Prueba del sábado:** la corrección va en **rondas de hasta 4 errores** (E1, E2…), primero los que se respondieron con certeza. Una ronda por día, a partir del día siguiente.
+
+---
+
+## 7. Cómo se mide (pestaña Progresso)
+
+- **Reglas de evaluación:**
+  - **La 1ª exposición no cuenta:** lo respondido el mismo día en que el tema aparece por primera vez queda solo como referencia.
+  - **El día solo da números** (nota 0–10): 40 % desempeño ajustado por dificultad (TRI), 20 % constancia, 15 % ritmo, 15 % calidad de los errores y 10 % volumen.
+  - **El veredicto es semanal:** la media de la semana comparada con el normal propio, que es la media de las 4 semanas anteriores.
+- **Minha evolução:** nota TRI estimada por área en la escala oficial, ritmo, acierto por dificultad, preguntas inéditas frente a repetidas, retención y cobertura.
+- **Acerto e tempo por nível** (últimos 14 días):
+
+  | Fila | Qué muestra |
+  |---|---|
+  | Nivel 1 de la clase | Acierto y tiempo mediano |
+  | Nivel 2 de la clase | Acierto y tiempo mediano |
+  | Oficiales inéditas | Acierto y tiempo mediano (referencia: ~3 min por pregunta en el ENEM) |
+  | ♻ Oficiales repetidas | Acierto y tiempo mediano, aparte para no inflar a las inéditas |
+
+  Debajo: la distancia entre el Nivel 1 y las oficiales, cuántas veces el plan del Nivel 2 fue correcto y el % de errores de interpretación.
+- **Reconsolidación:** embudo por escalón, aprobación, consolidados, cola, atrasados y recaídas.
+- **Informe semanal:** cada domingo la IA lee los datos y escribe un informe en el repositorio privado.
+
+---
+
+## 8. Datos y privacidad
+
+- **Dónde se guarda:** todo queda en el celular (localStorage) y se sincroniza con un repositorio **privado** de GitHub: estado, resumen para la IA y clases guardadas.
+- **El token de GitHub vive solo en el celular.** No va en el estado, en las copias ni en ningún repositorio.
+- **Este repositorio es público:** contiene solo la app, el banco de preguntas oficiales y los PDFs de las pruebas.

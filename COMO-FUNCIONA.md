@@ -39,7 +39,7 @@ La clase sigue este orden (varía un poco según la materia):
 | Parte | Qué hace | Por qué |
 |---|---|---|
 | Glosario | Como máximo 12 palabras nuevas, falsos amigos (bilhão ≠ billón) o conectores que engañan (todavia, aliás). Empieza cerrado: **tocar la palabra marcada muestra su definición** | Explicación junto al texto, sin ir y volver |
-| Apertura en el bus | 2 errores de días anteriores (no oficiales: esos van a la escalera); 1 por tema, sin repetir temas de los últimos 3 días | Recuperación espaciada |
+| Apertura en el bus | 2 errores de días anteriores (no oficiales: esos van a la escalera); 1 por tema, sin repetir temas de los últimos 3 días. Quedan fuera los errores sin enunciado ni tema (como los del diagnóstico ENEM 2009), porque la IA no tendría de dónde sacar el asunto | Recuperación espaciada |
 | Preguntas previas | 2 preguntas sobre las 2 ideas más importantes, antes de enseñarlas («chute com honestidade»). El texto marca «← isto responde à PQ1» donde está la respuesta | Intentar antes ayuda a fijar después, pero solo lo preguntado y si la respuesta aparece luego |
 | Clase en segmentos | Cada segmento empieza con «Segmento n/3» y la pregunta que responde. Luego **2 situaciones cortas** con el mismo principio y distinta apariencia («¿qué tienen en común?»), y recién ahí la regla en un recuadro. Sigue el **ejemplo resuelto correcto** (un «¿por qué este paso?» en el paso clave) y el **ejemplo práctico** (la 2ª situación resuelta, con la decisión clave en blanco). Después una **refutación** («Muita gente pensa que… Na verdade…»), si se puede con un error propio. Cierra con una **recuperación con mis palabras** (no huecos) y, tras el 3er segmento, la **S4 acumulativa** sobre el segmento 1 | Comparar casos induce el esquema; ejemplo correcto antes del error; recuperar sin copiar fija más; todas las cuentas, una operación por línea |
 | Nivel 1 · mezclado | Una pregunta parecida a un tema anterior (hay que decidir qué regla usar) y una de «¿en qué línea está el error?» | Distinguir temas, no solo aplicar la regla recién leída |
@@ -74,7 +74,8 @@ Las listas de repaso (varios temas a la vez) usan un **mapa de reconocimiento**:
 - **Banco:** más de 4.000 preguntas oficiales (ENEM y PPL), con el gabarito verificado contra los microdatos del INEP, los parámetros TRI y el tema de cada una.
   - Las ediciones reservadas para simulados quedan ocultas hasta su fecha. El ENEM 2026 está sellado hasta el simulado final.
   - Las preguntas con defecto (texto de apoyo perdido o anuladas por el INEP) quedan fuera. El botón «⚠ Questão com defeito» reporta una.
-- **Práctica del bloque:** solo entran preguntas cuyo tema principal **ya tuvo clase**.
+- **Qué preguntas pueden salir (en todo el app):** solo las que tienen el tema principal **y los temas secundarios** que ya tuvieron clase. Las demás vuelven solas cuando se enseña su tema. Si se falla una pregunta cuyo tema secundario todavía no se vio, la escalera espera esa clase.
+- **Listas mixtas («Lista oficial»):** hasta 10 preguntas, sin repetir una pregunta dentro de la lista. Primero las inéditas y después las vistas hace más tiempo; una pregunta vista en los últimos 14 días solo completa hasta 5, y una de los últimos 3 días nunca entra. La lista queda guardada y no cambia al reabrirla.
 - **Antes de A–E:** un toque en «Reli a pergunta final», para releer qué se pide.
 - **Scroll:** feed de preguntas oficiales de temas ya estudiados, para practicar suelto.
 

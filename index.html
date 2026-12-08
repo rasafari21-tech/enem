@@ -636,7 +636,7 @@ window.addEventListener("error", function (e) {
       t = t.split("{{RESPOSTAS}}").join((((state.respostas || {})[k] || "").trim() || "[escreva aqui as suas respostas]") + extra + rcTxt);
     }
     if (t.indexOf("{{ERROS}}") >= 0) {
-      const due = t.indexOf("ABERTURA NO ÔNIBUS") >= 0 ? aberturaErros(2, k) : dueErrors(t.indexOf("REFORÇO DOS MEUS ERROS") >= 0 ? 7 : MAX_REV);
+      const due = t.indexOf("ABERTURA NO ÔNIBUS") >= 0 ? aberturaErros(2, k) : dueErrors(999).filter((it) => !semAssunto(it)).slice(0, t.indexOf("REFORÇO DOS MEUS ERROS") >= 0 ? 7 : MAX_REV);
       t = t.split("{{ERROS}}").join(due.length ? "\n" + due.map((it) => { const q = (it.line.match(/\[it:([^\]]+)\]/) || [])[1], f = q && (state.fichas || {})[q]; return "- E-" + it.h + ": " + it.line + enunciadoDoErro(it) + (f ? " · MINHA FICHA DESTE ERRO: " + f.t : ""); }).join("\n") : "nenhum");
     }
     return t;
@@ -2135,7 +2135,9 @@ window.addEventListener("error", function (e) {
     const ad = (state.adiadas || {})[it.id]; if (ad && t < addDays(ad, 21)) return false;
     // 07/12: o tema PRINCIPAL da questão também precisa já ter tido aula (antes, uma questão entrava pela tag do tema do dia mesmo exigindo um tema futuro)
     if (it.node && NODES[it.node]) { const pn = primeiraAula(it.node); if (!pn || pn > t) return false; }
-    return !(it.pre || []).some((p) => { if (!NODES[p]) return false; const d = primeiraAula(p); return !d || d > t; });
+    // 08/12: os temas SECUNDÁRIOS (tags) também precisam já ter tido aula (lista de Biologia de 08/12: 5 de 8 oficiais exigiam temas de 2027)
+    const futuro = (p) => { if (!NODES[p]) return false; const d = primeiraAula(p); return !d || d > t; };
+    return !(it.pre || []).some(futuro) && !(it.tags || []).some(futuro);
   }
   // PRIORIDADE (pesquisa 02/12 com os parâmetros oficiais da TRI do INEP): nível da questão ≈ 500 + 100·b.
   // Zona de treino = 480 a 720 (do seu nível de hoje até a meta); muito difíceis (> 800) só no fim da fila.
@@ -2917,7 +2919,7 @@ window.addEventListener("error", function (e) {
       if (e0) { if (!e0.fim && e0.niv === 1 && x.d >= addDays(e0.base, 1)) step(e0, x, 1); continue; }
       const falso = !!x.ok && x.c === "C";
       if (x.ok && !falso) continue;
-      const pa = primeiraAula(it.node), base = pa && pa > x.d ? pa : x.d;
+      const pa = [it.node].concat(it.tags || []).filter((n) => NODES[n]).map(primeiraAula).filter(Boolean).sort().pop(), base = pa && pa > x.d ? pa : x.d; // espera a aula do último tema que a questão exige
       const n1 = !x.ok && (x.c === "S" || x.c === "D") && !!x.l && x.l !== "-" && !lacrada(it.ed, it.dia);
       L[x.it] = { id: x.it, node: it.node, area: it.area, d0: x.d, base, c0: x.c || "", l0: x.l || "-", g: it.g, src: x.k, falso, n1, niv: n1 ? 1 : 2, last: base, rec: 0, hist: [], usados: [x.it], fim: null };
     }
@@ -3212,13 +3214,15 @@ window.addEventListener("error", function (e) {
   }
   // abertura do ônibus: no máximo 1 erro por tema, sem repetir tema dos últimos 3 dias; erros OFICIAIS ficam com a escada de reconsolidação
   const temaDoErro = (line) => String(line).replace(/^OFICIAL [^·]*·[^·]*·[^·]*·[^·]*·\s*/, "").split(" · ")[0].trim().toLowerCase();
+  // erro sem enunciado e sem tema (ex.: «ENEM 2009 · Matemática · questão 148 · marquei A, certa D»): a IA não tem de onde tirar o assunto e inventava um qualquer
+  const semAssunto = (it) => /^(enem|ppl)\s+\d{4}$/.test(temaDoErro(it.line)) && !/\[it:/.test(it.line) && !enunciadoDoErro(it);
   function aberturaErros(n, k) {
     const t = String(k || tday()).split("#")[0], log = (state.aberturaLog = state.aberturaLog || {}), rec = new Set();
     Object.keys(log).forEach((kk) => { const d = kk.split("#")[0]; if (d < addDays(t, -10)) { delete log[kk]; return; } if (kk !== k && d >= addDays(t, -3) && d <= t) (log[kk] || []).forEach((x) => rec.add(x)); });
     const out = [], usados = new Set();
     for (const it of dueErrors(999)) {
       if (out.length >= n) break;
-      if (/\[it:/.test(it.line)) continue;
+      if (/\[it:/.test(it.line) || semAssunto(it)) continue;
       const tm = temaDoErro(it.line); if (usados.has(tm) || rec.has(tm)) continue;
       usados.add(tm); out.push(it);
     }
@@ -3647,9 +3651,17 @@ window.addEventListener("error", function (e) {
   }
 
   // ---- botão «Questões oficiais do tema» num bloco ----
-  function listaOficial(b) { // até 10 questões oficiais dos temas da lista, intercaladas, as nunca vistas primeiro
-    const seen = seenItems(), per = (b.nodes || []).map((n) => itemsOfNode(n, "E").sort((a, c) => seen.has(a.id) - seen.has(c.id)));
-    const out = []; for (let r = 0; out.length < 10 && per.some((l) => l.length > r); r++) per.forEach((l) => { if (l[r] && out.length < 10) out.push(l[r].id); });
+  function listaOficial(b, k) { // até 10 questões oficiais dos temas da lista, intercaladas, as nunca vistas primeiro
+    // 08/12: a lista fica GUARDADA (não muda ao reabrir), nunca tem a mesma questão duas vezes (uma questão pode ser de 2 temas da lista)
+    // e evita repetir: primeiro as nunca vistas, depois as vistas há mais tempo; vista nos últimos 14 dias só completa até 5 questões; nos últimos 3 dias, nunca
+    if (k && ((state.pratica || {})[k] || []).length) return state.pratica[k];
+    if (k) { const ja = []; (state.tent || []).forEach((x) => { if (x.k === k + "|ofi" && x.it && !ja.includes(x.it)) ja.push(x.it); }); if (ja.length) return ja; } // lista feita antes desta versão
+    const dk = k ? String(k).split("#")[0] : tday(), lim = addDays(dk, -14), lim3 = addDays(dk, -3), ult = {};
+    (state.tent || []).forEach((x) => { if (x.it && x.d && x.d < dk && !(ult[x.it] >= x.d)) ult[x.it] = x.d; });
+    const u = (it) => ult[it.id] || "";
+    const per = (b.nodes || []).map((n) => itemsOfNode(n, "E").filter((it) => !ult[it.id] || ult[it.id] < lim3).sort((a, c) => (u(a) < u(c) ? -1 : u(a) > u(c) ? 1 : 0)));
+    const out = []; for (let r = 0; out.length < 10 && per.some((l) => l.length > r); r++) per.forEach((l) => { const it = l[r]; if (it && out.length < 10 && !out.includes(it.id) && !(ult[it.id] >= lim && out.length >= 5)) out.push(it.id); });
+    if (k && dk <= tday() && out.length) { state.pratica = state.pratica || {}; state.pratica[k] = out; }
     return out;
   }
   function praticaOficial(b, k) {
@@ -3680,7 +3692,7 @@ window.addEventListener("error", function (e) {
     return { ids: ids || [], faltam: (ids || []).filter((id) => !feitos.has(id) && fora(k + "|ofi")(id)), feitos };
   }
   function oficiaisBtn(b, k) {
-    if (b.nodes && b.nodes.length && BANCO) { const n = listaOficial(b).length; return n ? '<button class="copy main" data-oflist="' + k + '">Lista oficial (' + n + " questões do INEP)</button> " : ""; }
+    if (b.nodes && b.nodes.length && BANCO) { const n = listaOficial(b, k).length; return n ? '<button class="copy main" data-oflist="' + k + '">Lista oficial (' + n + " questões do INEP)</button> " : ""; }
     if (!b.node || !BANCO) return "";
     if (!itensDoTema(b.node).length && !((state.praticaAdd || {})[k] || []).length && !((state.pratica || {})[k] || []).length) return "";
     const R = praticaAtual(b, k), n = R.ids.length, f = n - R.faltam.length;
@@ -3851,7 +3863,7 @@ window.addEventListener("error", function (e) {
       state.replan = { at: tday(), map: M }; applyReplan(); schedulePush(); render(); return;
     }
     if (t.hasAttribute("data-replan-undo")) { state.replan = { at: tday(), map: {} }; applyReplan(); schedulePush(); render(); return; }
-    if (t.dataset.oflist) { const bb = blockOfKey(t.dataset.oflist); if (bb) { const ids = listaOficial(bb); (bb.nodes || []).forEach((n) => nodeStart(n, iso(new Date()))); openOficiais(t.dataset.oflist + "|ofi", ids, "Lista oficial · " + short(bb.title, 40), { respKey: t.dataset.oflist }); } return; }
+    if (t.dataset.oflist) { const bb = blockOfKey(t.dataset.oflist); if (bb) { const ids = listaOficial(bb, t.dataset.oflist); schedulePush(); (bb.nodes || []).forEach((n) => nodeStart(n, iso(new Date()))); openOficiais(t.dataset.oflist + "|ofi", ids, "Lista oficial · " + short(bb.title, 40), { respKey: t.dataset.oflist }); } return; }
     if (t.dataset.pasteaula) {
       const kk = t.dataset.pasteaula, ta = document.querySelector('textarea[data-aula="' + kk + '"]');
       const pega = (txt) => {

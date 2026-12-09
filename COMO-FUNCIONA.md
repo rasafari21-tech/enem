@@ -22,7 +22,8 @@ El plan va semana a semana hasta el ENEM 2027. Respeta los prerrequisitos y se r
    - el tema;
    - los errores que tocan repasar;
    - temas parecidos ya estudiados;
-   - las reglas de la clase.
+   - las reglas de la clase;
+   - **las preguntas oficiales que se van a hacer después.** Al copiar el pacote, la app fija en ese momento la práctica (o la «Lista oficial») de ese bloque, incluidas las vagas ♻, y el pacote las manda tal cual. Así la clase prepara exactamente lo que sale en casa. Si no se copia el pacote, la lista se arma al abrirla, como antes.
 2. **La IA genera la clase** en HTML. Se pega en el bloque y la app la valida: largo, glosario, formato de las preguntas, alternativas parejas.
 3. **En el bus** se lee la clase y se responden sus preguntas dentro de la app, sin internet.
 4. **En casa:**
@@ -44,13 +45,14 @@ La clase sigue este orden (varía un poco según la materia):
 | Clase en segmentos | Cada segmento empieza con «Segmento n/3» y la pregunta que responde. Luego **2 situaciones cortas** con el mismo principio y distinta apariencia («¿qué tienen en común?»), y recién ahí la regla en un recuadro. Sigue el **ejemplo resuelto correcto** (un «¿por qué este paso?» en el paso clave) y el **ejemplo práctico** (la 2ª situación resuelta, con la decisión clave en blanco). Después una **refutación** («Muita gente pensa que… Na verdade…»), si se puede con un error propio. Cierra con una **recuperación con mis palabras** (no huecos) y, tras el 3er segmento, la **S4 acumulativa** sobre el segmento 1 | Comparar casos induce el esquema; ejemplo correcto antes del error; recuperar sin copiar fija más; todas las cuentas, una operación por línea |
 | Nivel 1 · mezclado | Una pregunta parecida a un tema anterior (hay que decidir qué regla usar) y una de «¿en qué línea está el error?» | Distinguir temas, no solo aplicar la regla recién leída |
 | Nivel 2 · leer y planear | Un **ejemplo resuelto de lectura** en 4 líneas (qué pide · datos que uso · qué sobra o qué hay que deducir · regla). Después 2 preguntas originales (no oficiales) tipo ENEM: primero se elige el **plan** (regla + qué sobra), y recién ahí aparecen las alternativas. Q1 en un contexto distinto a los de la clase; Q2 más lejano (otra área u otra representación). Cada una con «meta: 3 min» | Entrena lo que más se falla en el ENEM: leer, plantear y reconocer el tema en un contexto nuevo |
+| Revisión para la práctica de hoy | Sección propia (`revisao-pratica`, máx. 350 palabras, fuera del límite de 1.900), justo antes del cierre. **(a)** Para cada oficial de otro tema de la lista: 2–4 líneas con el concepto o la fórmula que exige, sin resolverla ni decir cuál es. **(b)** Para cada ♻: «Correção do meu erro» del error **original** (enunciado, mi letra, mi certeza, gabarito y ficha si hay): por qué me atrajo mi letra, la regla con un ejemplo, cómo reconocerlo y qué cobra el tema. El texto de la ♻ N2–N4 no se manda, para no adelantarla | La ♻ llega después de corregir el error, que es cuando la reconsolidación funciona |
 | Cierre · explícalo | Lo último de la clase: sin mirar, explicar el tema a un amigo de 12 años en 3 líneas (la regla · por qué funciona · un ejemplo propio). La respuesta escondida trae un modelo para comparar | Autoexplicación; la clase avisa desde el inicio que al final hay que explicarla |
 
 **Antes de estudiar:** la IA resuelve cada pregunta dos veces por caminos distintos antes de entregar la clase. Al pegarla, la app comprueba que la letra de «Resposta» del texto sea la misma que la del JSON; si no lo es, pide la corrección.
 
 En las materias de lectura, las secciones también terminan con recuperación con mis palabras y una pregunta acumulativa, y los confundibles van lado a lado con el detalle que los distingue. El Nivel 2 usa un texto-base (documento, mapa, charge), sin cuentas.
 
-Las listas de repaso (varios temas a la vez) usan un **mapa de reconocimiento**: pistas de cada tema y con qué se confunde. Después vienen preguntas de «¿qué tema resuelve esto?» sin las palabras-pista, con pares que se confunden.
+Las listas de repaso (varios temas a la vez) usan un **mapa de reconocimiento**: pistas de cada tema, con qué se confunde y una **revisión dirigida** (hasta 6 líneas por tema) hecha a partir de las preguntas de la «Lista oficial» ya fijada, agrupadas por tema. Después vienen preguntas de «¿qué tema resuelve esto?» sin las palabras-pista, con pares que se confunden.
 
 **En cada pregunta la app pide:**
 - **Certeza:** S (sé), D (dúvida), C (chute).
@@ -75,7 +77,7 @@ Las listas de repaso (varios temas a la vez) usan un **mapa de reconocimiento**:
   - Las ediciones reservadas para simulados quedan ocultas hasta su fecha. El ENEM 2026 está sellado hasta el simulado final.
   - Las preguntas con defecto (texto de apoyo perdido o anuladas por el INEP) quedan fuera. El botón «⚠ Questão com defeito» reporta una.
 - **Qué preguntas pueden salir (en todo el app):** solo las que tienen el tema principal **y los temas secundarios** que ya tuvieron clase. Las demás vuelven solas cuando se enseña su tema. Si se falla una pregunta cuyo tema secundario todavía no se vio, la escalera espera esa clase.
-- **Listas mixtas («Lista oficial»):** hasta 10 preguntas, sin repetir una pregunta dentro de la lista. Primero las inéditas y después las vistas hace más tiempo; una pregunta vista en los últimos 14 días solo completa hasta 5, y una de los últimos 3 días nunca entra. La lista queda guardada y no cambia al reabrirla.
+- **Listas mixtas («Lista oficial»):** hasta 10 preguntas, sin repetir una pregunta dentro de la lista. Primero entran solo las preguntas cuyo **tema principal** es uno de los temas de la lista; las que entran por un tema secundario solo completan hasta 5. Primero las inéditas y después las vistas hace más tiempo; una pregunta vista en los últimos 14 días solo completa hasta 5, y una de los últimos 3 días nunca entra. La lista queda guardada (desde que se copia el pacote, o desde que se abre) y no cambia al reabrirla.
 - **Antes de A–E:** un toque en «Reli a pergunta final», para releer qué se pide.
 - **Scroll:** feed de preguntas oficiales de temas ya estudiados, para practicar suelto.
 
@@ -94,8 +96,9 @@ Cada error oficial (y cada acierto marcado como chute) entra en la escalera. Los
 
 - Si se vuelve a fallar (**recaída**), vuelve a N1 (si nunca pasó la original) o a N2, reaparece en 2 días y va a la micro-corrección.
 - **Dónde aparecen:** 1–3 vagas por práctica del bloque según la cola (2 normalmente, 1 en semana leve, 3 si hay más de 10 pendientes, 0 si no hay ninguno), hasta 12 en la prueba del sábado, los atrasados (2+ días) el domingo, y «♻ Reconsolidação do dia» en los días sin práctica.
-- **Sin repetir entre listas:** si una pregunta ya se respondió en otra lista desde la fecha de esta, desaparece. Si un tema se queda sin preguntas nuevas, vuelve la original.
+- **Sin repetir entre listas:** si una pregunta ya se respondió en otra lista desde la fecha de esta, desaparece. Una ♻ que se falló y se reprograma en el mismo escalón sí vuelve a salir. Si un tema se queda sin preguntas nuevas, vuelve la original.
 - **Fichas de error:** «Errei porque … | Regra: … | Reconhecer: …». Se guardan desde las rondas de corrección, la micro-corrección o el lote de fichas, y vuelven a aparecer junto a la pregunta y en el tema.
+- **Sin doble corrección:** los errores ya corregidos en el pacote del bus (últimos 3 días) no entran en la micro-corrección de casa, que toma otros.
 
 ---
 

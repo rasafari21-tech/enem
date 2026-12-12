@@ -27,7 +27,7 @@ El plan va semana a semana hasta el ENEM 2027. Respeta los prerrequisitos y se r
 2. **La IA genera la clase** en HTML. Se pega en el bloque y la app la valida: largo, glosario, formato de las preguntas, alternativas parejas.
 3. **En el bus** se lee la clase y se responden sus preguntas dentro de la app, sin internet.
 4. **En casa:**
-   - la **práctica oficial del bloque**: preguntas reales del INEP del tema, más las de reconsolidación;
+   - la **práctica oficial del bloque**: **siempre 6 preguntas** (desde 12/12): 4 reales del INEP del tema y 2 de reconsolidación o de temas anteriores. En los días de lista, la «Lista oficial» también tiene 6. Hacer más del mismo tema en la misma sesión casi no mejora la retención (3 vs 9 problemas: sin diferencia); lo que rinde es repartirlas en días distintos;
    - la **micro-corrección** con la IA: el botón «Copiar prompt de casa» ya lleva las respuestas y los errores.
 5. **Sincronizar.** Todo se guarda en el celular y se sube solo a GitHub cuando hay internet.
 
@@ -95,7 +95,7 @@ Cada error oficial (y cada acierto marcado como chute) entra en la escalera. Los
 | N4 | Retención: otra edición (exige certeza) = **consolidado** | +16 días |
 
 - Si se vuelve a fallar (**recaída**), vuelve a N1 (si nunca pasó la original) o a N2, reaparece en 2 días y va a la micro-corrección.
-- **Dónde aparecen:** 1–3 vagas por práctica del bloque según la cola (2 normalmente, 1 en semana leve, 3 si hay más de 10 pendientes, 0 si no hay ninguno), hasta 12 en la prueba del sábado, los atrasados (2+ días) el domingo, y «♻ Reconsolidação do dia» en los días sin práctica.
+- **Dónde aparecen:** 2 vagas fijas en la práctica del bloque (0 si la cola está vacía; los lugares libres se llenan con temas anteriores), hasta 12 en la prueba del sábado, los atrasados (2+ días) el domingo, y «♻ Reconsolidação do dia» en los días sin práctica.
 - **Sin repetir entre listas:** si una pregunta ya se respondió en otra lista desde la fecha de esta, desaparece. Una ♻ que se falló y se reprograma en el mismo escalón sí vuelve a salir. Si un tema se queda sin preguntas nuevas, vuelve la original.
 - **Fichas de error:** «Errei porque … | Regra: … | Reconhecer: …». Se guardan desde las rondas de corrección, la micro-corrección o el lote de fichas, y vuelven a aparecer junto a la pregunta y en el tema.
 - **Sin doble corrección:** los errores ya corregidos en el pacote del bus (últimos 3 días) no entran en la micro-corrección de casa, que toma otros.

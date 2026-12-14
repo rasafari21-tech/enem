@@ -112,7 +112,7 @@ Cada error oficial (y cada acierto marcado como chute) entra en la escalera. Los
   - **Al final:** todas las preguntas para el alumno de una vez (verificación, con tus palabras, mecanismo o transferencia). Se responde una sola vez; el mensaje 2 corrige eso y trae el caderno entero, con las soluciones al final. Después, la IA solo responde a «NÃO ENTENDI» o «FIM».
   - Retrasar el feedback hasta después de las oficiales no le quita efecto (Butler, Karpicke y Roediger 2007), y explicar el porqué ayuda a transferir más que dar solo el gabarito (Butler, Godbole y Marsh 2013). El gabarito manda: la IA no cambia de posición porque se insista, solo si se le muestra un paso de razonamiento correcto.
 - **Diaria (micro-corrección):** el prompt de casa lleva las respuestas del día y como máximo 2 errores (1 en semana leve): recaídas recientes de la escalera y errores nuevos de los últimos 10 días sin ficha. La IA corrige con pistas, sin dar la respuesta de entrada.
-- **Prueba del sábado:** la corrección va en **rondas de hasta 4 errores** (E1, E2…), primero los que se respondieron con certeza. Hasta 2 rondas el mismo día; las que sobran, una por día a partir del día siguiente.
+- **Prueba del sábado:** la corrección va en **rondas de hasta 4 errores** (E1, E2…), primero los que se respondieron con certeza. Hasta 2 rondas el mismo día; las que sobran quedan para el **sábado** (aparecen todas juntas en Hoje; lo que no se haga vuelve el sábado siguiente).
 
 ---
 

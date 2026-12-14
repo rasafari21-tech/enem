@@ -28,7 +28,8 @@ El plan va semana a semana hasta el ENEM 2027. Respeta los prerrequisitos y se r
 3. **En el bus** se lee la clase y se responden sus preguntas dentro de la app, sin internet.
 4. **En casa:**
    - la **práctica oficial del bloque**: **siempre 6 preguntas** (desde 12/12): 4 reales del INEP del tema y 2 de reconsolidación o de temas anteriores. En los días de lista, la «Lista oficial» también tiene 6. Hacer más del mismo tema en la misma sesión casi no mejora la retención (3 vs 9 problemas: sin diferencia); lo que rinde es repartirlas en días distintos;
-   - la **micro-corrección** con la IA: el botón «Copiar prompt de casa» ya lleva las respuestas y los errores.
+   - **primero las oficiales, después la IA** (desde 14/12): la corrección con la IA va al final y cubre la clase y las oficiales juntas. El botón «Copiar prompt de casa» ya lleva todas las respuestas.
+   - **Tiempos de casa** (mediodía): oficiales 22 min · pausa 4 · corrección 16 · caderno 14 · FIM 4. Tarde: oficiales 15 · corrección 12 · FIM 3 · «Preparar amanhã» 5. Datos del 03 al 12/12: tardas una mediana de 82 s por oficial y 5–21 min por práctica; lo que no entraba era el chat con la IA, con muchas idas y vueltas.
 5. **Sincronizar.** Todo se guarda en el celular y se sube solo a GitHub cuando hay internet.
 
 ---
@@ -104,7 +105,12 @@ Cada error oficial (y cada acierto marcado como chute) entra en la escalera. Los
 
 ## 6. Correcciones
 
-- **En casa, después del bus:** la IA explica directo cada error (respuesta, paso clave y por qué la alternativa marcada parecía correcta), empezando por los que se marcaron con certeza. Después pide explicar lo que se erró como a un amigo de 12 años y hace una pregunta de «¿por qué?». El gabarito manda: la IA no cambia de posición porque se insista, solo si se le muestra un paso de razonamiento correcto.
+- **En casa, después de las oficiales: corrección en un solo mensaje.** La IA corrige todo junto (clase y oficiales), en este orden:
+  - **Errores con certeza:** hasta 5 líneas cada uno: por qué atraía la letra marcada, la regla con el paso clave y cómo reconocer el tipo de pregunta. Son los que más se corrigen con feedback (hipercorrección).
+  - **Otros errores de las oficiales y aciertos por chute:** 1–2 líneas cada uno.
+  - **Errores de la clase sin certeza:** 1 línea cada uno, porque la explicación ya está en la clase.
+  - **Al final:** todas las preguntas para el alumno de una vez (verificación, con tus palabras, mecanismo o transferencia). Se responde una sola vez; el mensaje 2 corrige eso y trae el caderno entero, con las soluciones al final. Después, la IA solo responde a «NÃO ENTENDI» o «FIM».
+  - Retrasar el feedback hasta después de las oficiales no le quita efecto (Butler, Karpicke y Roediger 2007), y explicar el porqué ayuda a transferir más que dar solo el gabarito (Butler, Godbole y Marsh 2013). El gabarito manda: la IA no cambia de posición porque se insista, solo si se le muestra un paso de razonamiento correcto.
 - **Diaria (micro-corrección):** el prompt de casa lleva las respuestas del día y como máximo 2 errores (1 en semana leve): recaídas recientes de la escalera y errores nuevos de los últimos 10 días sin ficha. La IA corrige con pistas, sin dar la respuesta de entrada.
 - **Prueba del sábado:** la corrección va en **rondas de hasta 4 errores** (E1, E2…), primero los que se respondieron con certeza. Hasta 2 rondas el mismo día; las que sobran, una por día a partir del día siguiente.
 
@@ -112,6 +118,7 @@ Cada error oficial (y cada acierto marcado como chute) entra en la escalera. Los
 
 ## 7. Cómo se mide (pestaña Progresso)
 
+- **Horario real de cada etapa** (desde 14/12, `state.etapas`): abrir la clase, finalizarla, abrir las oficiales, guardar la última, copiar el prompt de casa y pegar «Meus erros». Sirve para ajustar los minutos de cada tramo con datos reales.
 - **Reglas de evaluación:**
   - **La 1ª exposición no cuenta:** lo respondido el mismo día en que el tema aparece por primera vez queda solo como referencia.
   - **El día solo da números** (nota 0–10): 40 % desempeño ajustado por dificultad (TRI), 20 % constancia, 15 % ritmo, 15 % calidad de los errores y 10 % volumen.

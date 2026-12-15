@@ -148,3 +148,15 @@ Cada error oficial (y cada acierto marcado como chute) entra en la escalera. Los
 - **Dónde se guarda:** todo queda en el celular (localStorage) y se sincroniza con un repositorio **privado** de GitHub: estado, resumen para la IA y clases guardadas.
 - **El token de GitHub vive solo en el celular.** No va en el estado, en las copias ni en ningún repositorio.
 - **Este repositorio es público:** contiene solo la app, el banco de preguntas oficiales y los PDFs de las pruebas.
+
+## Redacción: la página de la prueba
+
+- **Temas inéditos y oficiales sin PDF:** el pacote de redacción le pide a la IA la página de la prueba recreada en el formato exacto del INEP:
+  - la línea «PROPOSTA SIMULADA · textos motivadores adaptados para treino»;
+  - el cuadro «INSTRUÇÕES PARA A REDAÇÃO» con las palabras oficiales (versión 2024);
+  - «TEXTOS MOTIVADORES»: de 4 a 6 textos (TEXTO I…), de géneros mezclados como hace el INEP: diccionario o ley, reportaje, artículo académico o de opinión, literatura o canción, tabla-infográfico e imagen descrita; cada uno con su fuente en formato INEP («Disponível em: … Acesso em: … (adaptado).»), solo con autores, órganos y datos reales;
+  - el comando oficial, palabra por palabra.
+
+  Nada de glosario ni de ayudas dentro de la página: eso va después, tras la línea «— depois da prova —».
+- **Temas oficiales que están en los PDFs del app** (2014, 2015, 2016, 2018 y 2021): el bloque tiene el botón «Proposta oficial (página do caderno do INEP)» con la página real, y el pacote no recrea los textos. La imagen se guarda sola para leerla sin internet cuando el bloque está a 2 días o menos.
+- **Pantalla Hoy:** las instrucciones paso a paso están ocultas por defecto; el botón al final de Hoy las vuelve a mostrar.

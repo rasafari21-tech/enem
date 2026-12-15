@@ -105,13 +105,17 @@ Cada error oficial (y cada acierto marcado como chute) entra en la escalera. Los
 
 ## 6. Correcciones
 
-- **En casa, después de las oficiales: corrección en un solo mensaje.** La IA corrige todo junto (clase y oficiales), en este orden:
-  - **Errores con certeza:** hasta 5 líneas cada uno: por qué atraía la letra marcada, la regla con el paso clave y cómo reconocer el tipo de pregunta. Son los que más se corrigen con feedback (hipercorrección).
-  - **Otros errores de las oficiales y aciertos por chute:** 1–2 líneas cada uno.
-  - **Errores de la clase sin certeza:** 1 línea cada uno, porque la explicación ya está en la clase.
-  - **Al final:** todas las preguntas para el alumno de una vez (verificación, con tus palabras, mecanismo o transferencia). Se responde una sola vez; el mensaje 2 corrige eso y trae el caderno entero, con las soluciones al final. Después, la IA solo responde a «NÃO ENTENDI» o «FIM».
-  - Retrasar el feedback hasta después de las oficiales no le quita efecto (Butler, Karpicke y Roediger 2007), y explicar el porqué ayuda a transferir más que dar solo el gabarito (Butler, Godbole y Marsh 2013). El gabarito manda: la IA no cambia de posición porque se insista, solo si se le muestra un paso de razonamiento correcto.
-- **Diaria (micro-corrección):** el prompt de casa lleva las respuestas del día y como máximo 2 errores (1 en semana leve): recaídas recientes de la escalera y errores nuevos de los últimos 10 días sin ficha. La IA corrige con pistas, sin dar la respuesta de entrada.
+- **Corrección dinámica, un error por vez** (desde 15/12; vale en casa, en las rondas, en la micro-corrección y en el chat de la clase):
+  1. La IA pregunta solo «Você marcou X. Por que escolheu X?», sin decir la correcta ni explicar.
+  2. El alumno responde en 1 línea (o «não lembro» / «chutei»).
+  3. A partir de lo que él dijo (sin suponer el motivo): en 1 línea, dónde se rompió el razonamiento; después la respuesta correcta y la regla con el paso clave, en hasta 4 líneas.
+  4. 1 ejercicio simulado parecido, para reconsolidar.
+  5. Corrección en 1–2 líneas, la ficha del error y el siguiente.
+  - **Chute o en blanco:** no hay pregunta de «¿por qué?»; empieza con una mini-explicación de 2–3 líneas y sigue con el ejercicio. Acierto por chute: la mini-explicación, sin ejercicio.
+  - **Orden:** primero los errores con certeza, después duda, después chute. Todos pasan por el ciclo.
+  - Cada mensaje de la IA tiene como máximo 5 líneas; si el alumno pregunta algo en el medio, la respuesta es directa y corta. Después de los errores, lo demás (verificación, caderno) va también de a uno. «FIM» corta.
+  - El gabarito manda: la IA no cambia de posición porque se insista, solo si se le muestra un paso de razonamiento correcto.
+- **Diaria (micro-corrección):** el prompt de casa lleva las respuestas del día y como máximo 2 errores (1 en semana leve): recaídas recientes de la escalera y errores nuevos de los últimos 10 días sin ficha. Usa el mismo ciclo.
 - **Prueba del sábado:** la corrección va en **rondas de hasta 4 errores** (E1, E2…), primero los que se respondieron con certeza. Hasta 2 rondas el mismo día; las que sobran quedan para el **sábado** (aparecen todas juntas en Hoje; lo que no se haga vuelve el sábado siguiente).
 
 ---

@@ -1,0 +1,91 @@
+{
+ "Segurança pública no Brasil": {
+  "textos": [
+   {
+    "t": "texto",
+    "corpo": "Art. 144. A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio, através dos seguintes órgãos:\nI – polícia federal;\nII – polícia rodoviária federal;\nIII – polícia ferroviária federal;\nIV – polícias civis;\nV – polícias militares e corpos de bombeiros militares;\nVI – polícias penais federal, estaduais e distrital.",
+    "fonte": "BRASIL. Constituição da República Federativa do Brasil de 1988. Disponível em: www.planalto.gov.br. Acesso em: 16 dez. 2026 (fragmento)."
+   },
+   {
+    "t": "tabela",
+    "titulo": "Violência letal no Brasil",
+    "cab": [
+     "Indicador",
+     "2024",
+     "2025"
+    ],
+    "linhas": [
+     [
+      "Mortes violentas intencionais",
+      "44.127",
+      "40.775"
+     ],
+     [
+      "Taxa por 100 mil habitantes",
+      "20,6",
+      "19,1"
+     ],
+     [
+      "Feminicídios",
+      "1.504",
+      "1.571"
+     ]
+    ],
+    "fonte": "FÓRUM BRASILEIRO DE SEGURANÇA PÚBLICA. Anuário Brasileiro de Segurança Pública 2026. Disponível em: forumseguranca.org.br. Acesso em: 16 dez. 2026 (adaptado)."
+   },
+   {
+    "t": "texto",
+    "corpo": "O Brasil registrou 45.747 homicídios em 2023, a menor taxa em 11 anos: 21,2 por 100 mil habitantes. A queda, porém, não alcança todos da mesma forma. Entre os jovens de 15 a 29 anos, a taxa chegou a 45,1 por 100 mil, mais que o dobro da média nacional. Entre pessoas negras, foram 35.213 vítimas e taxa de 28,9 por 100 mil; entre não negras, a taxa foi de 10,6. A violência letal continua concentrada nos mesmos grupos e territórios, o que exige políticas que olhem para quem mais morre.",
+    "fonte": "IPEA; FÓRUM BRASILEIRO DE SEGURANÇA PÚBLICA. Atlas da Violência 2025. Disponível em: www.ipea.gov.br. Acesso em: 16 dez. 2026 (adaptado)."
+   },
+   {
+    "t": "texto",
+    "corpo": "Em 2025, intervenções de policiais civis e militares deixaram 6.602 mortos no país, o maior número da série histórica: em média, 18 pessoas por dia. No mesmo ano, as mortes violentas intencionais caíram para a menor taxa desde 2012. Para pesquisadores, os dois movimentos mostram que reduzir a violência e controlar o uso da força pelo Estado são desafios que precisam caminhar juntos.",
+    "fonte": "AGÊNCIA PÚBLICA. Feminicídios e ações policiais elevam mortes violentas no país. Disponível em: apublica.org. Acesso em: 16 dez. 2026 (adaptado)."
+   },
+   {
+    "t": "texto",
+    "corpo": "A Câmara dos Deputados aprovou, em março de 2026, em dois turnos, a Proposta de Emenda à Constituição da Segurança Pública. O texto leva para a Constituição o Sistema Único de Segurança Pública (Susp), criado em 2018 por lei, para organizar a cooperação entre União, estados e municípios, e também os fundos nacionais de segurança pública e penitenciário, de onde sai parte do dinheiro da área. A proposta seguiu para o Senado.",
+    "fonte": "CORREIO BRAZILIENSE. Câmara aprova PEC da Segurança Pública e texto segue ao Senado. Disponível em: www.correiobraziliense.com.br. Acesso em: 16 dez. 2026 (adaptado)."
+   }
+  ],
+  "glossario": [
+   [
+    "incolumidade",
+    "estado de quem está são e salvo, sem dano → incolumidad, integridad"
+   ],
+   [
+    "patrimônio",
+    "bens que pertencem a alguém → patrimonio, bienes"
+   ],
+   [
+    "feminicídio",
+    "assassinato de mulher por ser mulher (violência de gênero) → feminicidio"
+   ],
+   [
+    "taxa por 100 mil habitantes",
+    "quantas vítimas há para cada 100 mil pessoas; permite comparar lugares de tamanhos diferentes → tasa por cada 100 mil habitantes"
+   ],
+   [
+    "intervenção policial",
+    "ação da polícia; aqui, mortes causadas por policiais em serviço → intervención policial"
+   ],
+   [
+    "série histórica",
+    "conjunto de dados de vários anos, comparáveis entre si → serie histórica"
+   ],
+   [
+    "Proposta de Emenda à Constituição (PEC)",
+    "projeto que muda o texto da Constituição → propuesta de enmienda constitucional"
+   ],
+   [
+    "turno",
+    "cada uma das votações obrigatórias de uma PEC → vuelta, ronda de votación"
+   ],
+   [
+    "fundo",
+    "reserva de dinheiro para um fim específico → fondo"
+   ]
+  ]
+ }
+}

@@ -1,6 +1,6 @@
 // Service worker: guarda o app no iPhone para abrir SEM INTERNET (no ônibus).
 // Página: tenta a rede primeiro (para pegar versões novas) e, sem internet, usa a cópia salva.
-const CACHE = "enem-v122";
+const CACHE = "enem-v123";
 const CORE = ["./", "./index.html", "./manifest.json", "./apple-touch-icon.png", "./icon-192.png", "./icon-512.png", "./favicon-32x32.png", "./vendor/pdf.min.mjs", "./vendor/pdf.worker.min.mjs", "./vendor/wasm/openjpeg.wasm", "./vendor/wasm/jbig2.wasm", "./vendor/wasm/qcms_bg.wasm"];
 
 self.addEventListener("install", (e) => {
@@ -21,7 +21,8 @@ self.addEventListener("fetch", (e) => {
   if (url.hostname === "api.github.com") return;
   // Banco de questões e PDFs das provas: o app já guarda no IndexedDB; aqui só passa direto pela rede.
   if (url.origin === location.origin && /\/(banco|provas)\//.test(url.pathname)) return;
-  const isPage = req.mode === "navigate" || (url.origin === location.origin && /\/(index\.html)?$/.test(url.pathname));
+  // só a página do app; outras páginas (ex.: redacao/proposta.html, imagens das propostas) seguem o caminho de cópia salva
+  const isPage = url.origin === location.origin && /\/(index\.html)?$/.test(url.pathname);
   if (isPage) {
     // sempre a versão mais nova: o «?fresh=» passa por cima do cache do GitHub (que guarda a página por até 10 min)
     // a rede continua baixando mesmo se demorar: a versão nova fica salva para a próxima abertura

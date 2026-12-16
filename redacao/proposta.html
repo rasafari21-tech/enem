@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proposta de redação</title>
+<style>
+  body { margin: 0; background: #e9e9e9; color: #111; font-family: "Times New Roman", Times, serif; }
+  .folha { max-width: 760px; margin: 0 auto; background: #fff; padding: 22px 18px 40px; min-height: 100vh; box-sizing: border-box; }
+  .aviso { font-family: Arial, Helvetica, sans-serif; font-size: 11px; letter-spacing: .04em; color: #555; text-align: center; margin: 0 0 14px; text-transform: uppercase; }
+  .instr { border: 1.5px solid #111; padding: 10px 12px; font-size: 14px; line-height: 1.35; margin-bottom: 20px; }
+  .instr h2 { font-family: Arial, Helvetica, sans-serif; font-size: 14px; text-align: center; margin: 0 0 6px; }
+  .instr p { margin: 2px 0; }
+  .instr .sub { padding-left: 18px; }
+  h3 { font-family: Arial, Helvetica, sans-serif; font-size: 14px; margin: 18px 0 6px; }
+  .rot { font-family: Arial, Helvetica, sans-serif; font-weight: bold; font-size: 13px; margin: 16px 0 4px; }
+  .txt { font-size: 16px; line-height: 1.45; text-align: justify; margin: 0; }
+  .txt p { margin: 0 0 6px; }
+  .fonte { font-size: 12px; text-align: right; margin: 4px 0 0; color: #222; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; margin: 4px 0; }
+  caption { font-family: Arial, Helvetica, sans-serif; font-weight: bold; font-size: 13px; margin-bottom: 4px; }
+  th, td { border: 1px solid #111; padding: 4px 6px; text-align: left; }
+  th { background: #f0f0f0; }
+  .img { border: 1px dashed #777; padding: 10px; font-size: 14px; font-style: italic; color: #333; }
+  .comando { font-size: 16px; line-height: 1.45; text-align: justify; }
+  .depois { margin-top: 34px; border-top: 2px solid #111; padding-top: 10px; font-family: Arial, Helvetica, sans-serif; font-size: 14px; }
+  .depois summary { cursor: pointer; font-weight: bold; }
+  .depois dt { font-weight: bold; margin-top: 6px; }
+  .depois dd { margin: 0 0 0 12px; }
+  .erro { font-family: Arial, Helvetica, sans-serif; padding: 30px 0; text-align: center; }
+  .voltar { display: inline-block; margin-bottom: 12px; font-family: Arial, Helvetica, sans-serif; font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="folha" id="f"><p class="erro">Carregando a proposta…</p></div>
+<script>
+(function () {
+  var f = document.getElementById("f");
+  var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  var ROM = ["I", "II", "III", "IV", "V", "VI", "VII"];
+  var tema = new URLSearchParams(location.search).get("t") || "";
+  fetch("propostas.json").then(function (r) { return r.json(); }).then(function (P) {
+    var p = P[tema];
+    if (!p) { f.innerHTML = '<p class="erro">Proposta não encontrada para este tema.</p>'; return; }
+    document.title = "Proposta · " + tema;
+    var h = '<a class="voltar" href="../index.html">← voltar ao app</a>' +
+      '<p class="aviso">Proposta simulada · textos motivadores adaptados para treino</p>' +
+      '<div class="instr"><h2>INSTRUÇÕES PARA A REDAÇÃO</h2>' +
+      "<p>1. O rascunho da redação deve ser feito no espaço apropriado.</p>" +
+      "<p>2. O texto definitivo deve ser escrito à tinta preta, na folha própria, em até 30 (trinta) linhas.</p>" +
+      "<p>3. A redação que apresentar cópia dos textos da Proposta de Redação ou do Caderno de Questões terá o número de linhas copiadas desconsiderado para a contagem de linhas.</p>" +
+      "<p>4. Receberá nota zero, em qualquer das situações expressas a seguir, a redação que:</p>" +
+      '<p class="sub">4.1. tiver até 7 (sete) linhas escritas, sendo considerada “texto insuficiente”;</p>' +
+      '<p class="sub">4.2. fugir ao tema ou não atender ao tipo dissertativo-argumentativo;</p>' +
+      '<p class="sub">4.3. apresentar parte do texto deliberadamente desconectada do tema proposto;</p>' +
+      '<p class="sub">4.4. apresentar nome, assinatura, rubrica ou outras formas de identificação no espaço destinado ao texto.</p></div>' +
+      "<h3>TEXTOS MOTIVADORES</h3>";
+    p.textos.forEach(function (x, i) {
+      h += '<p class="rot">TEXTO ' + ROM[i] + "</p>";
+      if (x.t === "tabela") {
+        h += "<table><caption>" + esc(x.titulo) + "</caption><tr>" + x.cab.map(function (c) { return "<th>" + esc(c) + "</th>"; }).join("") + "</tr>" +
+          x.linhas.map(function (l) { return "<tr>" + l.map(function (c) { return "<td>" + esc(c) + "</td>"; }).join("") + "</tr>"; }).join("") + "</table>";
+      } else if (x.t === "imagem") {
+        h += '<div class="img">[IMAGEM: ' + esc(x.desc) + "]</div>" + (x.legenda ? '<p class="txt">' + esc(x.legenda) + "</p>" : "");
+      } else {
+        h += '<div class="txt">' + String(x.corpo).split(/\n+/).map(function (l) { return "<p>" + esc(l) + "</p>"; }).join("") + "</div>";
+      }
+      h += '<p class="fonte">' + esc(x.fonte) + "</p>";
+    });
+    h += "<h3>PROPOSTA DE REDAÇÃO</h3>" +
+      '<p class="comando">A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema “' + esc(tema) +
+      "”, apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.</p>";
+    if (p.glossario && p.glossario.length) {
+      h += '<details class="depois"><summary>— depois da prova — glossário dos textos (com o espanhol)</summary><dl>' +
+        p.glossario.map(function (g) { return "<dt>" + esc(g[0]) + "</dt><dd>" + esc(g[1]) + "</dd>"; }).join("") + "</dl></details>";
+    }
+    f.innerHTML = h;
+  }).catch(function () { f.innerHTML = '<p class="erro">Sem internet e sem cópia salva desta proposta. Abra uma vez com wifi.</p>'; });
+})();
+</script>
+</body>
+</html>

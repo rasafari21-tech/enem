@@ -29,7 +29,13 @@ El plan va semana a semana hasta el ENEM 2027. Respeta los prerrequisitos y se r
 4. **En casa:**
    - la **práctica oficial del bloque**: **siempre 6 preguntas** (desde 12/12): 4 reales del INEP del tema y 2 de reconsolidación o de temas anteriores. En los días de lista, la «Lista oficial» también tiene 6. Hacer más del mismo tema en la misma sesión casi no mejora la retención (3 vs 9 problemas: sin diferencia); lo que rinde es repartirlas en días distintos;
    - **primero las oficiales, después la IA** (desde 14/12): la corrección con la IA va al final y cubre la clase y las oficiales juntas. El botón «Copiar prompt de casa» ya lleva todas las respuestas.
-   - **Tiempos de casa** (mediodía): oficiales 22 min · pausa 4 · corrección 16 · caderno 14 · FIM 4. Tarde: oficiales 15 · corrección 12 · FIM 3 · «Preparar amanhã» 5. Datos del 03 al 12/12: tardas una mediana de 82 s por oficial y 5–21 min por práctica; lo que no entraba era el chat con la IA, con muchas idas y vueltas.
+   - **Tiempos de casa** (desde 16/12, con la corrección dinámica de ~3–4 min por error):
+     - **Mediodía:** oficiales 20 min · pausa 4 · corrección 22 · caderno 10 (solo los pasos borrados si la corrección se alargó) · FIM 4.
+     - **Tarde:** oficiales 15 · corrección hasta las 18:55 (mecanismo y transferencia solo si sobra tiempo) · FIM · «Preparar amanhã» 5.
+     - **Lista mixta:** lista 20 · pausa 4 · corrección 28 · FIM 4.
+     - **Linguagens:** corrección 25 · FIM 5.
+     - Si se acaba el horario, se escribe FIM: los errores que faltaron vuelven solos en la revisión y en la escalera ♻.
+     - **Datos:** mediana de 82 s por oficial (03–12/12). El 14/12 la práctica de la tarde llevó 29 min, desde que se abrió hasta que se copió el prompt de casa; se recalibra con `state.etapas` cuando haya una semana de datos.
 5. **Sincronizar.** Todo se guarda en el celular y se sube solo a GitHub cuando hay internet.
 
 ---

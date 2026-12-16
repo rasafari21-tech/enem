@@ -157,7 +157,15 @@ Cada error oficial (y cada acierto marcado como chute) entra en la escalera. Los
 
 ## Redacción: la página de la prueba
 
-- **Temas inéditos y oficiales sin PDF:** el pacote de redacción le pide a la IA la página de la prueba recreada en el formato exacto del INEP:
+- **Temas inéditos (los 21 desde el 16/12):** la página de la prueba ya está escrita y guardada en el app (`redacao/propostas.json`). El bloque tiene el botón «Proposta (página da prova, textos motivadores)», que abre `redacao/proposta.html`:
+  - el cuadro de instrucciones oficial;
+  - 4 o 5 textos motivadores de géneros mezclados: artículo de ley transcrito, tabla con datos y texto de órgano o periódico;
+  - todos los datos y fuentes reales, verificados el 16/12/2026;
+  - el comando oficial;
+  - el glosario con el español, cerrado, después de «— depois da prova —».
+
+  El pacote le dice a la IA que no recree los textos. La página se guarda sola para leerla sin internet cuando el bloque está a 2 días o menos.
+- **Temas oficiales sin PDF:** el pacote de redacción le pide a la IA la página de la prueba recreada en el formato exacto del INEP:
   - la línea «PROPOSTA SIMULADA · textos motivadores adaptados para treino»;
   - el cuadro «INSTRUÇÕES PARA A REDAÇÃO» con las palabras oficiales (versión 2024);
   - «TEXTOS MOTIVADORES»: de 4 a 6 textos (TEXTO I…), de géneros mezclados como hace el INEP: diccionario o ley, reportaje, artículo académico o de opinión, literatura o canción, tabla-infográfico e imagen descrita; cada uno con su fuente en formato INEP («Disponível em: … Acesso em: … (adaptado).»), solo con autores, órganos y datos reales;

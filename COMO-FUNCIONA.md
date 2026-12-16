@@ -157,6 +157,19 @@ Cada error oficial (y cada acierto marcado como chute) entra en la escalera. Los
 
 ## Redacción: la página de la prueba
 
+- **Resumen propio de la redacción (desde 16/12):**
+  - **Bloque P7/P7s/P7t/P7p:** no tiene «Minhas respostas» ni «Meus erros». Tiene un solo campo, «Correção da IA», donde se pega el bloque final de la corrección.
+  - **Fuera de la revisión espaciada:** la corrección no entra (tampoco los errores de español). Va solo al resumen y a las métricas.
+  - **Qué devuelve la IA:** el prompt de corrección le pide, antes de la línea de notas, `FALHAS:` (hasta 6 códigos de un catálogo fijo: C1-ESP, C3-TESE, C5-DETALH…), `PONTO FORTE:` y `META:` (una acción verificable para la próxima redacción).
+  - **Ciclo:** desde la segunda redacción, el prompt lleva la meta anterior y las fallas que se repiten, y pide `META ANTERIOR: cumprida | parcial | não cumprida`.
+  - **«Resumo da redação»:** aparece debajo del campo y se actualiza al pegar:
+    - nota y C1–C5 con ▲/▼ frente a la redacción anterior, el gráfico del total y la nota de la profesora;
+    - si se cumplió la meta anterior;
+    - punto fuerte;
+    - fallas de esta redacción;
+    - **fallas que se repiten** (2 de las últimas 3) y las resueltas;
+    - la meta para la próxima y la competencia más débil.
+  - **Métricas → Redação:** suma la tabla «Falhas mais frequentes» (veces, última, se repite o resuelta) y el historial de metas.
 - **Temas inéditos (los 21 desde el 16/12):** la página de la prueba ya está escrita y guardada en el app (`redacao/propostas.json`). El bloque tiene el botón «Proposta (página da prova, textos motivadores)», que abre `redacao/proposta.html`:
   - el cuadro de instrucciones oficial;
   - 4 o 5 textos motivadores de géneros mezclados: artículo de ley transcrito, tabla con datos y texto de órgano o periódico;

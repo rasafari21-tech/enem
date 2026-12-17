@@ -52,7 +52,7 @@ La clase sigue este orden (varía un poco según la materia):
 | Clase en segmentos | Cada segmento empieza con «Segmento n/3» y la pregunta que responde. Luego **2 situaciones cortas** con el mismo principio y distinta apariencia («¿qué tienen en común?»), y recién ahí la regla en un recuadro. Sigue el **ejemplo resuelto correcto** (un «¿por qué este paso?» en el paso clave) y el **ejemplo práctico** (la 2ª situación resuelta, con la decisión clave en blanco). Después una **refutación** («Muita gente pensa que… Na verdade…»), si se puede con un error propio. Cierra con una **recuperación con mis palabras** (no huecos) y, tras el 3er segmento, la **S4 acumulativa** sobre el segmento 1 | Comparar casos induce el esquema; ejemplo correcto antes del error; recuperar sin copiar fija más; todas las cuentas, una operación por línea |
 | Nivel 1 · mezclado | Una pregunta parecida a un tema anterior (hay que decidir qué regla usar) y una de «¿en qué línea está el error?» | Distinguir temas, no solo aplicar la regla recién leída |
 | Nivel 2 · leer y planear | Un **ejemplo resuelto de lectura** en 4 líneas (qué pide · datos que uso · qué sobra o qué hay que deducir · regla). Después 2 preguntas originales (no oficiales) tipo ENEM: primero se elige el **plan** (regla + qué sobra), y recién ahí aparecen las alternativas. Q1 en un contexto distinto a los de la clase; Q2 más lejano (otra área u otra representación). Cada una con «meta: 3 min» | Entrena lo que más se falla en el ENEM: leer, plantear y reconocer el tema en un contexto nuevo |
-| Revisión para la práctica de hoy | Sección propia (`revisao-pratica`, máx. 350 palabras, fuera del límite de 1.900), justo antes del cierre. **(a)** Para cada oficial de otro tema de la lista: 2–4 líneas con el concepto o la fórmula que exige, sin resolverla ni decir cuál es. **(b)** Para cada ♻: «Correção do meu erro» del error **original** (enunciado, mi letra, mi certeza, gabarito y ficha si hay): por qué me atrajo mi letra, la regla con un ejemplo, cómo reconocerlo y qué cobra el tema. El texto de la ♻ N2–N4 no se manda, para no adelantarla | La ♻ llega después de corregir el error, que es cuando la reconsolidación funciona |
+| Revisión para la práctica de hoy | Sección propia (`revisao-pratica`, máx. 350 palabras, fuera del límite de 1.900), justo antes del cierre. Para cada oficial de **otro tema** de la lista: 2–4 líneas con el concepto o la fórmula que exige, sin resolverla. Desde el 17/12 **ya no trae la corrección de los errores ♻**: eso pasó a la sesión «♻ Reconsolidação» | La clase trata solo su tema |
 | Cierre · explícalo | Lo último de la clase: sin mirar, explicar el tema a un amigo de 12 años en 3 líneas (la regla · por qué funciona · un ejemplo propio). La respuesta escondida trae un modelo para comparar | Autoexplicación; la clase avisa desde el inicio que al final hay que explicarla |
 
 **Antes de estudiar:** la IA resuelve cada pregunta dos veces por caminos distintos antes de entregar la clase. Al pegarla, la app comprueba que la letra de «Resposta» del texto sea la misma que la del JSON; si no lo es, pide la corrección.
@@ -101,17 +101,33 @@ Cada error oficial (y cada acierto marcado como chute) entra en la escalera. Los
 | N3 | Transferencia: otra habilidad o más difícil (exige certeza) | +7 días |
 | N4 | Retención: otra edición (exige certeza) = **consolidado** | +16 días |
 
-- Si se vuelve a fallar (**recaída**), vuelve a N1 (si nunca pasó la original) o a N2, reaparece en 2 días y va a la micro-corrección.
+- Si se vuelve a fallar (**recaída**), vuelve a N1 (si nunca pasó la original) o a N2, reaparece en 2 días y entra en la cola de la sesión «♻ Reconsolidação».
 - **Dónde aparecen:** 2 vagas fijas en la práctica del bloque (0 si la cola está vacía; los lugares libres se llenan con temas anteriores), hasta 12 en la prueba del sábado, los atrasados (2+ días) el domingo, y «♻ Reconsolidação do dia» en los días sin práctica.
 - **Sin repetir entre listas:** si una pregunta ya se respondió en otra lista desde la fecha de esta, desaparece. Una ♻ que se falló y se reprograma en el mismo escalón sí vuelve a salir. Si un tema se queda sin preguntas nuevas, vuelve la original.
-- **Fichas de error:** «Errei porque … | Regra: … | Reconhecer: …». Se guardan desde las rondas de corrección, la micro-corrección o el lote de fichas, y vuelven a aparecer junto a la pregunta y en el tema.
-- **Sin doble corrección:** los errores ya corregidos en el pacote del bus (últimos 3 días) no entran en la micro-corrección de casa, que toma otros.
+- **Fichas de error:** «Errei porque … | Regra: … | Reconhecer: …». Se guardan desde la sesión ♻ (líneas «FICHA E…») y desde las rondas de la prueba del sábado, y vuelven a aparecer junto a la pregunta y en el tema.
+- **Sesión «♻ Reconsolidação» (desde el 18/12):** la reconsolidación con la IA ya no va pegada a las clases: tiene su propio bloque de 1,5 h.
+  - **Cuándo:** un bloque por semana, elegido solo por el app. El orden de preferencia es:
+    1. un P5 o P8 (ya son de refuerzo);
+    2. un minimódulo;
+    3. un re-enseño;
+    4. la tarde P2 del miércoles;
+    5. otra tarde P2;
+    6. una tarde P3.
+
+    Nunca reemplaza una redacción, una prueba ni una lista P4, y no hay sesión en la «reta final» ni en la semana del ENEM. El tema de ese horario va a «Pendentes» y sus oficiales no se liberan hasta que lo hagas.
+  - **Sesión extra:** si la cola llega a 14 errores, Hoy ofrece convertir la próxima tarde elegible en ♻ extra (nunca dos sesiones ♻ el mismo día). Lo decides tú y se puede deshacer antes de preparar el pacote.
+  - **La cola:** errores oficiales de la escalera que todavía no se corrigieron (sin ficha y sin «corrigido») y que no pasaron ningún nivel, o que recayeron después de la última corrección. Primero las recaídas, después certeza, duda y chute; dentro de cada grupo, los más viejos. Los errores de la práctica de bloques hechos antes del 18/12 cuentan como corregidos ese día, porque el prompt de casa de entonces los corregía todos.
+  - **Cómo es (máximo 8 errores):**
+    - **Víspera, 18:55:** «Copiar prompt do pacote ♻» fija los errores. La IA hace una clase con la corrección de cada error (por qué atrajo tu letra, la regla, cómo reconocerlo) y una pregunta RC por error.
+    - **Bus:** primero las «♻ Questões» oficiales (el escalón de cada error), después la clase ♻.
+    - **Casa:** «Copiar prompt da correção ♻», en el mismo chat. Corrección dinámica solo de lo que volviste a errar hoy o acertaste por chute (máximo 5 errores, 7 si la sesión es de mañana). Cada uno termina en «FICHA E…», que se pega para «Salvar fichas».
+    - **Al marcar la sesión hecha:** lo demás cuenta como corregido; lo que no entró vuelve en la próxima.
 
 ---
 
 ## 6. Correcciones
 
-- **Corrección dinámica, un error por vez** (desde 15/12; vale en casa, en las rondas, en la micro-corrección y en el chat de la clase):
+- **Corrección dinámica, un error por vez** (desde 15/12; vale en casa, en las rondas, en la sesión ♻ y en el chat de la clase):
   1. La IA pregunta solo «Você marcou X. Por que escolheu X?», sin decir la correcta ni explicar.
   2. El alumno responde en 1 línea (o «não lembro» / «chutei»).
   3. A partir de lo que él dijo (sin suponer el motivo): en 1 línea, dónde se rompió el razonamiento; después la respuesta correcta y la regla con el paso clave, en hasta 4 líneas.
@@ -121,8 +137,8 @@ Cada error oficial (y cada acierto marcado como chute) entra en la escalera. Los
   - **Orden:** primero los errores con certeza, después duda, después chute. Todos pasan por el ciclo.
   - Cada mensaje de la IA tiene como máximo 5 líneas; si el alumno pregunta algo en el medio, la respuesta es directa y corta. Después de los errores, lo demás (verificación, caderno) va también de a uno. «FIM» corta.
   - El gabarito manda: la IA no cambia de posición porque se insista, solo si se le muestra un paso de razonamiento correcto.
-- **Diaria (micro-corrección):** el prompt de casa lleva las respuestas del día y como máximo 2 errores (1 en semana leve): recaídas recientes de la escalera y errores nuevos de los últimos 10 días sin ficha. Usa el mismo ciclo.
-- **Prueba del sábado:** la corrección va en **rondas de hasta 4 errores** (E1, E2…), primero los que se respondieron con certeza. Hasta 2 rondas el mismo día; las que sobran quedan para el **sábado** (aparecen todas juntas en Hoje; lo que no se haga vuelve el sábado siguiente).
+- **Clase normal (desde el 18/12):** el prompt de casa corrige solo el tema de hoy (la clase y las oficiales de ese tema). Las oficiales ♻ y de otros temas que fallaste aparecen en una lista «NÃO corrija aqui» y van a la cola ♻. Ya no hay micro-corrección R# ni fichas en lote.
+- **Prueba del sábado:** la corrección va en **rondas de hasta 4 errores** (E1, E2…), primero los que se respondieron con certeza. Hasta 2 rondas el mismo día; las que sobran quedan para el **sábado** (aparecen todas juntas en Hoje; lo que no se haga vuelve el sábado siguiente). Desde el 18/12, las rondas que sobran ya no reaparecen el sábado siguiente: esos errores entran en la cola de la sesión ♻.
 
 ---
 

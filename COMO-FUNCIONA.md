@@ -40,6 +40,29 @@ El plan va semana a semana hasta el ENEM 2027. Respeta los prerrequisitos y se r
 
 ---
 
+### Pausa de fin de año (18/12/2026 → 01/01/2027)
+- **Cada día, solo la «Mini-revisão do dia»** (15–20 min, sin IA, funciona sin internet). Son 10 preguntas oficiales:
+  - **2 ♻** de tu escalera, que avanzan la cola;
+  - **8 de temas ya estudados, una por tema y mezcladas por área:** primero tus errores aún no dominados, después los temas que van cayendo, los flojos y los de revisión vencida. Nunca preguntas vistas en los últimos 3 días.
+
+  Además trae **1 ficha** para recordar la regla antes de verla. Se arma una vez por día y queda guardada. Se marca sola al terminar las 10.
+- **Los bloques del plan no aparecen en esos días.** Los 12 temas de la pausa van a **«Pendentes»** con la nota «adiado pela pausa de fim de ano»:
+  - Potência elétrica;
+  - variação linguística;
+  - pH e indicadores;
+  - Patrimônio;
+  - Estatística: mediana e moda;
+  - TIC;
+  - Sais e óxidos;
+  - Literatura contemporânea;
+  - Redação M3, Aplicar M3 y M4;
+  - Re-ensino Potências de 10.
+
+  Se hacen en el lugar de un bloque de refuerzo, de un minimódulo, de un día leve o de una semana de consolidación. Sus preguntas oficiales no se liberan hasta que se estudian.
+- **Lo que no pasa a Pendentes:** las listas P4 del 29 al 31/12 y el «Refazer 5 erros» del 26/12, porque la mini-revisión los reemplaza.
+- **Durante la pausa no hay** sesiones ♻ (la próxima es el 06/01) ni revisión de domingo.
+- **El 01/01 a las 18:55** aparece el preparo del 02/01, cuando vuelve el plan normal.
+
 ## 3. Cómo está hecha la clase
 
 La clase sigue este orden (varía un poco según la materia):

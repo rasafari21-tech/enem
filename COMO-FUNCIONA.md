@@ -4,6 +4,25 @@ Guía del flujo de la app: qué pasa cada día, de dónde salen las preguntas y 
 
 ---
 
+## 0. Cómo está organizada la app (desde 19/12)
+Todas las pantallas siguen el mismo orden: **qué hacer → qué falta → información**, y la información queda cerrada hasta que la abres.
+- **Hoy:**
+  1. **Hoy · o que fazer:** la tarjeta del día (bloques, sesión ♻ o mini-revisión) y la revisión del domingo si toca.
+  2. **Pendente:** errores para la sesión ♻, la escalera, rondas o tipos de error que falten, y **Pendentes (n)**, una línea por tema que se abre al tocarla.
+  3. **Avisos (n), cerrado:** ayer, backup, re-planificar, hito y temas de revisión.
+  - Solo los fallos urgentes (no se pudo guardar, el backup automático falló) quedan arriba.
+- **Semana:** un día por línea, con el resumen de sus bloques; se abre al tocar y hoy aparece abierto.
+- **Progreso:** 7 secciones numeradas; solo «Esta semana» está abierta.
+  1. Esta semana;
+  2. Redação, questões oficiais e provas;
+  3. Erros e reconsolidação;
+  4. Diário;
+  5. Temas e aprendizagem;
+  6. Ajustes e re-planejar;
+  7. Dados e backup.
+- **Rotinas:** primero las que se usan (P1, P2, P3, P4, PR, P7, P6q/P6c…) y después «Outras rotinas». Cada una se abre al tocarla.
+- **Prompts:** cada modelo se abre al tocarlo.
+
 ## 1. La semana
 
 | Día | Bloque 1 · 12:00–13:30 | Bloque 2 · 17:30–19:00 |
